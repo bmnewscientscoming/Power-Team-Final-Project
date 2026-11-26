@@ -1,0 +1,20 @@
+{
+  "_note": "All values are ILLUSTRATIVE assumptions. Replace with real quotes before making any claim.",
+  "transport_sar_per_t_km": 0.45,
+  "loading_sar_per_t": 0.0,
+  "trip_sar": 0.0,
+  "truck_capacity_t": 20.0,
+  "min_suitability": 0.4,
+  "review_enabled": true,
+  "moisture_margin_pts": 1.5,
+  "fiber_margin_cm": 0.5,
+  "max_contamination_pct": 6.0,
+  "thin_margin_sar_per_t": 5.0,
+  "comp_sum_tolerance_pts": 2.0,
+  "borderline_min_gain_sar": 50.0,
+  "classifier_min_confidence": 0.7,
+  "assumed_dominant_share": 0.6,
+  "pool_window_days": 30,
+  "pool_min_batches": 2,
+  "zero_length_suspect_pct_fiber": 5.0
+}

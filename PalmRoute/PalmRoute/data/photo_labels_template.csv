@@ -1,0 +1,3 @@
+image_file,batch_id,photo_date,collector_initials,dominant_class,whole_frond_pct,rachis_pct,leaflet_pct,fiber_pct,seed_kernel_pct,image_quality,moisture_pct_measured,fiber_length_cm_measured,split,notes
+photos/train/IMG_0001.jpg,,2026-12-01,XX,leaflet,5,10,80,5,0,ok,18.5,,train,sample laid flat on grey tarp; ruler visible
+photos/test/IMG_0101.jpg,,2026-12-02,XX,whole_frond,85,5,10,0,0,ok,22.0,,test,held-out collection day
