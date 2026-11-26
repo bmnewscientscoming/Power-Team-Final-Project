@@ -1,0 +1,6 @@
+product,yield_t_per_t_input,price_sar_per_t,process_cost_sar_per_t_input,suit_frond,suit_rachis,suit_leaflet,suit_fiber,suit_seed,moist_min,moist_max,min_fiber_cm
+biochar,0.25,1200,150,0.9,1,0.7,0.6,0.9,0,25,0
+panels,0.8,900,250,0.5,1,0.3,0.4,0,0,20,0
+compost,0.5,300,60,0.8,0.4,1,0.5,0.3,30,70,0
+drilling_fluid,0.6,1800,400,0.2,0.3,0.2,0.3,1,0,15,0
+textile_fiber,0.5,2500,600,0,0,0.2,1,0,0,30,8
